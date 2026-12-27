@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Link ed2k per eMule (DDUnlimited)",
+  "version": "1.0.0",
+  "description": "Corregge i link ed2k:// che i browser recenti rifiutano, così si aprono di nuovo in eMule.",
+  "content_scripts": [
+    {
+      "matches": ["*://ddunlimited.net/*", "*://*.ddunlimited.net/*"],
+      "js": ["ed2k.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
